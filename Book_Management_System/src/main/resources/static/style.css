@@ -1,0 +1,15 @@
+body {
+    background-color: #f8f9fa;
+}
+
+table th, table td {
+    vertical-align: middle;
+}
+
+.modal-title {
+    font-weight: 600;
+}
+
+.btn i {
+    margin-right: 5px;
+}
